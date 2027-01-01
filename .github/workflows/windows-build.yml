@@ -1,0 +1,29 @@
+name: Windows build
+on:
+  workflow_dispatch:
+  push:
+    paths: ['app/**', '.github/workflows/windows-build.yml']
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with: { version: 10.4.1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: pnpm, cache-dependency-path: app/pnpm-lock.yaml }
+      - run: pnpm install --frozen-lockfile
+        working-directory: app
+      - run: pnpm android:web
+        working-directory: app
+      - name: Copy web assets into desktop
+        shell: pwsh
+        run: Copy-Item -Recurse app/android-web app/desktop/web
+      - run: npm install
+        working-directory: app/desktop
+      - run: npx electron-builder --win nsis portable
+        working-directory: app/desktop
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rafiq-al-ustadh-windows
+          path: app/desktop/release/*.exe
