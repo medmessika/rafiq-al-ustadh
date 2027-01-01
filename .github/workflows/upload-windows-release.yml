@@ -1,0 +1,27 @@
+name: Upload Windows release assets
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download Windows artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: rafiq-al-ustadh-windows
+          path: windows-assets
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 53117789501
+      - name: Upload installer and portable to v1.0
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ls -lah windows-assets
+          test "$(find windows-assets -maxdepth 1 -name '*.exe' | wc -l)" -eq 2
+          gh release upload v1.0 windows-assets/*.exe --repo "${{ github.repository }}" --clobber
