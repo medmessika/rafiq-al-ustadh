@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="760" viewBox="0 0 760 760">
+  <!-- أصل محلي أصلي لرفيق الأستاذ: خطوط دفتر ونقاط بألوان الهوية الأطلسية -->
+  <rect width="760" height="760" fill="#f6f1e8"/>
+  <g stroke="#155b78" stroke-opacity="0.10" stroke-width="2">
+    <path d="M0 95h760M0 190h760M0 285h760M0 380h760M0 475h760M0 570h760M0 665h760"/>
+    <path d="M95 0v760M285 0v760M475 0v760M665 0v760" stroke-opacity="0.05"/>
+  </g>
+  <g fill="none" stroke="#0f766e" stroke-opacity="0.16" stroke-width="3">
+    <circle cx="150" cy="150" r="46"/>
+    <circle cx="610" cy="330" r="62"/>
+    <circle cx="250" cy="610" r="54"/>
+    <path d="M520 90l34 58-68 0z"/>
+    <path d="M90 430l58 0-29 50z"/>
+  </g>
+  <g fill="#e6b653" fill-opacity="0.35">
+    <circle cx="380" cy="140" r="9"/><circle cx="690" cy="560" r="11"/>
+    <circle cx="120" cy="700" r="8"/><circle cx="470" cy="660" r="7"/>
+    <circle cx="660" cy="120" r="7"/><circle cx="330" cy="430" r="6"/>
+  </g>
+  <g stroke="#c96755" stroke-opacity="0.18" stroke-width="4" stroke-linecap="round">
+    <path d="M430 240h150M430 268h104"/>
+    <path d="M130 330h118M130 358h76"/>
+    <path d="M520 520h132M520 548h88"/>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+# انسخ هذا الملف باسم signing.properties ولا ترفعه إلى أي مستودع.
+# أنشئ ملف keystore خاصاً بك عبر Android Studio أو keytool ثم أدخل بياناته هنا.
+storeFile=../keystore/teacher-assistant-release.jks
+storePassword=CHANGE_ME
+keyAlias=teacherassistant
+keyPassword=CHANGE_ME

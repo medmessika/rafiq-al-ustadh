@@ -1,0 +1,53 @@
+# الأسرار ومفاتيح التوقيع — لا تدخل المستودع أبدًا
+*.jks
+*.keystore
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+.dev.vars
+**/signing.properties
+**/keystore/
+**/private-signing/
+
+# بيانات ونسخ احتياطية
+*.db
+*.sqlite
+*.sqlite3
+*backup*.json
+
+# التبعيات ومخرجات البناء
+**/node_modules/
+.pnpm-store/
+dist/
+build/
+android-web/
+**/.gradle/
+app/android/app/build/
+app/android/app/src/main/assets/public/
+app/android/app/src/main/assets/capacitor.config.json
+app/android/local.properties
+.wrangler/
+
+# ملفات مبنية
+*.apk
+*.aab
+*.idsig
+
+# مؤقت وسجلات
+.tmp*
+tmp/
+temp/
+*.log
+.manus-logs/
+.project-config.json
+verification/
+
+# نظام ومحررات
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~

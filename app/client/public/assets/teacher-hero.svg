@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <!-- أصل محلي أصلي لرفيق الأستاذ: كتاب مفتوح وقلم وخطوط دفتر بألوان الهوية -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#083042"/>
+      <stop offset="0.58" stop-color="#155b78"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.08" stroke-width="2">
+    <path d="M0 100h1200M0 200h1200M0 300h1200M0 400h1200M0 500h1200M0 600h1200"/>
+  </g>
+  <circle cx="1010" cy="120" r="150" fill="#e6b653" fill-opacity="0.18"/>
+  <circle cx="140" cy="600" r="180" fill="#83dacc" fill-opacity="0.14"/>
+  <!-- الكتاب المفتوح -->
+  <g transform="translate(600 360)">
+    <path d="M0 -120 C -90 -165 -210 -165 -320 -120 L -320 150 C -210 105 -90 105 0 150 Z" fill="#f6f1e8"/>
+    <path d="M0 -120 C 90 -165 210 -165 320 -120 L 320 150 C 210 105 90 105 0 150 Z" fill="#fffaf0"/>
+    <path d="M0 -120 L 0 150" stroke="#155b78" stroke-opacity="0.35" stroke-width="5"/>
+    <g stroke="#155b78" stroke-opacity="0.4" stroke-width="9" stroke-linecap="round">
+      <path d="M-260 -70h180M-260 -20h210M-260 30h150M-260 80h190"/>
+      <path d="M60 -70h190M60 -20h150M60 30h210M60 80h130"/>
+    </g>
+    <path d="M-320 150 C -210 105 -90 105 0 150 C 90 105 210 105 320 150 L 320 185 C 210 140 90 140 0 185 C -90 140 -210 140 -320 185 Z" fill="#e6b653"/>
+  </g>
+  <!-- القلم -->
+  <g transform="translate(930 470) rotate(38)">
+    <rect x="-22" y="-190" width="44" height="300" rx="14" fill="#e6b653"/>
+    <path d="M-22 110 L0 190 L22 110 Z" fill="#f6f1e8"/>
+    <path d="M-8 152 L0 190 L8 152 Z" fill="#173543"/>
+    <rect x="-22" y="-190" width="44" height="42" rx="14" fill="#c96755"/>
+  </g>
+  <g fill="#e6b653">
+    <circle cx="220" cy="150" r="10"/><circle cx="330" cy="100" r="7"/>
+    <circle cx="880" cy="180" r="8"/><circle cx="180" cy="480" r="8"/>
+  </g>
+</svg>

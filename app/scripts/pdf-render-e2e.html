@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <style>
+    #pdf-render-area { position: fixed; left: -10000px; top: 0; width: 794px; min-height: 1123px; background: #fff; color: #183235; padding: 36px; direction: rtl; font-family: Arial, sans-serif; }
+    h1 { color: #0f766e; text-align: center; }
+    table { width: 100%; border-collapse: collapse; margin-top: 24px; }
+    th, td { padding: 12px; border: 1px solid #b6cecb; }
+    th { background: #e4f3f0; }
+  </style>
+  <script src="../android-web/vendor/html2canvas.min.js"></script>
+  <script src="../node_modules/jspdf/dist/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <div id="pdf-render-area">
+    <h1>تقرير اختبار PDF</h1>
+    <p>PDF_CONTENT_CHECK: صفحة اختبار غير فارغة.</p>
+    <table><thead><tr><th>التلميذ</th><th>المعدل</th></tr></thead><tbody><tr><td>أحمد</td><td>15/20</td></tr><tr><td>سارة</td><td>17/20</td></tr></tbody></table>
+  </div>
+  <pre id="result">RUNNING</pre>
+  <script>
+    async function capturePdfArea(area) {
+      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      if (document.fonts?.ready) await document.fonts.ready;
+      const canvas = await html2canvas(area, {
+        scale: 2,
+        backgroundColor: '#ffffff',
+        useCORS: true,
+        logging: false,
+        windowWidth: Math.max(area.scrollWidth, 794),
+        windowHeight: Math.max(area.scrollHeight, 1123),
+        onclone: clonedDocument => {
+          const clonedArea = clonedDocument.getElementById('pdf-render-area');
+          clonedArea.style.position = 'absolute';
+          clonedArea.style.left = '0';
+          clonedArea.style.top = '0';
+          clonedArea.style.visibility = 'visible';
+          clonedArea.style.display = 'block';
+        },
+      });
+      if (!canvas.width || !canvas.height) throw new Error('PDF render area is empty');
+      return canvas;
+    }
+    (async () => {
+      try {
+        const canvas = await capturePdfArea(document.getElementById('pdf-render-area'));
+        const pixels = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data;
+        let nonWhitePixels = 0;
+        for (let index = 0; index < pixels.length; index += 64) {
+          if (pixels[index] < 245 || pixels[index + 1] < 245 || pixels[index + 2] < 245) nonWhitePixels++;
+        }
+        const pdf = new window.jspdf.jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
+        pdf.addImage(canvas.toDataURL('image/png'), 'PNG', 10, 10, 190, 267, '', 'FAST');
+        const bytes = new Uint8Array(pdf.output('arraybuffer'));
+        const header = String.fromCharCode(...bytes.slice(0, 4));
+        document.getElementById('result').textContent = JSON.stringify({ status: 'PDF_E2E_OK', canvasWidth: canvas.width, canvasHeight: canvas.height, nonWhitePixels, pdfBytes: bytes.length, header });
+      } catch (error) {
+        document.getElementById('result').textContent = JSON.stringify({ status: 'PDF_E2E_FAILED', message: String(error) });
+      }
+    })();
+  </script>
+</body>
+</html>
