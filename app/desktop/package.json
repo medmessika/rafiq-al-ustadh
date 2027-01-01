@@ -1,6 +1,6 @@
 {
   "name": "rafiq-al-ustadh-desktop",
-  "version": "1.6.18",
+  "version": "1.0.0",
   "private": true,
   "description": "نسخة سطح المكتب من رفيق الأستاذ",
   "main": "main.cjs",
@@ -17,10 +17,34 @@
   "build": {
     "appId": "dz.messika.teacherassistant.desktop",
     "productName": "رفيق الأستاذ",
-    "files": ["main.cjs", "package.json"],
-    "directories": { "output": "release" },
-    "win": { "target": ["nsis", "portable"], "icon": "../android/app/src/main/res/mipmap-xxxhdpi-v4/ic_launcher.png" },
-    "mac": { "category": "public.app-category.education" },
-    "linux": { "target": ["AppImage", "deb"], "category": "Education" }
+    "files": [
+      "main.cjs",
+      "package.json",
+      "web/**/*"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "../client/public/assets/app-icon.png"
+    },
+    "mac": {
+      "category": "public.app-category.education"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Education"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
   }
 }
