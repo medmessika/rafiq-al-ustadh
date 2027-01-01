@@ -30,7 +30,7 @@
         "nsis",
         "portable"
       ],
-      "icon": "../client/public/assets/app-icon.png"
+      "icon": "../ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png"
     },
     "mac": {
       "category": "public.app-category.education"
