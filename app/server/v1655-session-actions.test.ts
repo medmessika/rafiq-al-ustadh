@@ -102,6 +102,6 @@ describe("1.6.55 customizable session actions and pinned notes", () => {
     for (const phrase of ["إجراءات الحصة", "مراجعة الملاحظة المثبتة", "إزالة التثبيت", "استعادة الافتراضي"]) {
       expect(i18n).toContain(phrase);
     }
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(html).toContain("إصدار التطبيق 1.0");
   });
 });

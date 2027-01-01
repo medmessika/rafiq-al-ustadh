@@ -132,7 +132,7 @@ describe("all-subjects round B: per-subject marks (1.6.101)", () => {
     expect(html).toContain("showOralColumn");
     expect(html).toContain("العلامات — {{ settings.profile.subject");
     expect(html).toContain("defaultSubjectName()");
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(html).toContain("إصدار التطبيق 1.0");
     expect(i18n).toContain("Enter grades");
     expect(i18n).toContain("Saisir les notes");
     expect(i18n).toContain("Introducir notas");

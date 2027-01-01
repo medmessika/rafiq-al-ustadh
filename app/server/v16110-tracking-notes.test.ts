@@ -17,6 +17,6 @@ describe("1.6.111 notes review in live tracking",()=>{
  });
  it("functions exposed and version bumped",()=>{
   expect(html).toContain("notesListStudent,openStudentNotes,openTrackingNotes,addNoteFromList,editStudentNote,deleteStudentNote");
-  expect(html).toContain("إصدار التطبيق 1.6.111");
+  expect(html).toContain("إصدار التطبيق 1.0");
  });
 });

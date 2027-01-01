@@ -101,8 +101,8 @@ describe("1.6.70 extra aesthetic documents", () => {
   });
 
   it("bumps version to 1.6.70 / 103", () => {
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
+    expect(html).toContain("إصدار التطبيق 1.0");
   });
 });

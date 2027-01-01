@@ -121,9 +121,9 @@ describe("1.6.104 prints Material list + annual UI wiring",()=>{
   expect(html).toContain("{key:'planned',label:'المخطط'");
  });
  it("ships as 1.6.104 / 135",()=>{
-  expect(html).toContain("إصدار التطبيق 1.6.111");
-  expect(gradle).toContain('versionName "1.6.111"');
-  expect(gradle).toContain("versionCode 144");
+  expect(html).toContain("إصدار التطبيق 1.0");
+  expect(gradle).toContain('versionName "1.0"');
+  expect(gradle).toContain("versionCode 145");
  });
 });
 

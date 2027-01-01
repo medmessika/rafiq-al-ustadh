@@ -126,9 +126,9 @@ describe("1.6.84 الجولة د: مخطط الجلوس", () => {
 
   it("الربط والإصدار والترجمات", () => {
     expect(html).toContain('<script src="/seating-core.js"></script>');
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
     for (const phrase of ["ترتيب التوزيع", "استبعاد غائبي اليوم", "جهاز معطّل", "طاولة معطلة", "تثبيت في مكانه"]) {
       expect(i18n).toContain(phrase);
     }

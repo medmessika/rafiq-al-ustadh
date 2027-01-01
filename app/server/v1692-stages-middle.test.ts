@@ -165,6 +165,6 @@ describe("stages round B: middle school (1.6.101)", () => {
     expect(html).toContain("function inferSlotEnd(start,end='')");
     // secondary formula path untouched
     expect(html).toContain("const parts=[[continuousValue,rule.continuous],[practicalValue,rule.practical],[oralValue,rule.oral??rule.practical],[testValue,rule.test],[examValue,rule.exam]]");
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(html).toContain("إصدار التطبيق 1.0");
   });
 });

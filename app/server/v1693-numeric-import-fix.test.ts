@@ -99,7 +99,7 @@ describe("numeric import fix (1.6.101)", () => {
     expect(info.groups[0].decoded).toBe("1 متوسط 1");
     expect(html).toContain("cleanupNumericImport");
     expect(html).toContain("parseStudentWorkbookMatrices");
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(html).toContain("إصدار التطبيق 1.0");
   });
 });
 

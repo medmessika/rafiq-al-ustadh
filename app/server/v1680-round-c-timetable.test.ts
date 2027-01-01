@@ -91,8 +91,8 @@ describe("1.6.84 round C: one-day exceptions and teacher week", () => {
     for (const phrase of ["ملخص اليوم", "استثناء مؤقت ليوم محدد", "حفظ الاستثناء", "تطبيقي مخبر", "السبت"]) {
       expect(i18n).toContain(phrase);
     }
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain('versionName "1.6.111"');
-    expect(gradle).toContain("versionCode 144");
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain('versionName "1.0"');
+    expect(gradle).toContain("versionCode 145");
   });
 });

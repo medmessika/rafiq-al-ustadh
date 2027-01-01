@@ -70,6 +70,6 @@ describe("middle natural sciences رقمنة (1.6.101)", () => {
     expect(parsed.groups.map((g: any) => g.sourceName)).toEqual(["2 متوسط 1", "2 متوسط 3"]);
     const all = parsed.groups.flatMap((g: any) => g.students);
     expect(all.every((s: any) => !/^[\d\s]+$/.test(s.name))).toBe(true);
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(html).toContain("إصدار التطبيق 1.0");
   });
 });

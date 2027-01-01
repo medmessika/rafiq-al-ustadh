@@ -102,8 +102,8 @@ describe("1.6.84 duplicate names on import + tracking photo", () => {
     for (const phrase of ["احتمال تكرار:", "تحديث الموجود", "إضافة جديد", "دمج مكرري هذا القسم"]) {
       expect(i18n).toContain(phrase);
     }
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain('versionName "1.6.111"');
-    expect(gradle).toContain("versionCode 144");
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain('versionName "1.0"');
+    expect(gradle).toContain("versionCode 145");
   });
 });

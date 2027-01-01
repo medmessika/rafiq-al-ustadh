@@ -51,7 +51,7 @@ describe("server round deployed (1.6.85)", () => {
   });
 
   it("bumps the app version with the deployed server", () => {
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(html).toContain("إصدار التطبيق 1.0");
     expect(readme).toContain("rafiq-al-ustadh-import.medmessika.workers.dev");
   });
 });

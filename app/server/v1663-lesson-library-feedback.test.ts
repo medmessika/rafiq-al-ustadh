@@ -63,8 +63,8 @@ describe("1.6.63 lesson library phone feedback", () => {
     expect(section).toContain('@click="openNewLessonCard">بطاقة درس جديدة</button>');
     expect(section).toContain("إجراءات البطاقة");
     expect(i18n).toContain("التصفية وأدوات المكتبة والسنة الدراسية");
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
   });
 });

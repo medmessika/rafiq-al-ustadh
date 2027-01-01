@@ -15,6 +15,6 @@ describe("1.6.111 tracking name and grade entry fixes",()=>{
  it("save toasts dedupe and sit above mobile nav",()=>{
   expect(html).toContain("toasts.value=toasts.value.filter(t=>!(t.message===message&&t.type===type))");
   expect(html).toContain("bottom-24 md:left-8 md:bottom-8");
-  expect(html).toContain("إصدار التطبيق 1.6.111");
+  expect(html).toContain("إصدار التطبيق 1.0");
  });
 });

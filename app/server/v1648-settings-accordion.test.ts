@@ -53,7 +53,7 @@ describe("1.6.48 simplified settings tab", () => {
       'v-model="settings.subject.hasOral"',
       '@click="settings.archiveCurrentSeason"',
       '@click="settings.startNewSchoolYear"',
-      "إصدار التطبيق 1.6.111",
+      "إصدار التطبيق 1.0",
     ]) {
       expect(settings, marker).toContain(marker);
     }

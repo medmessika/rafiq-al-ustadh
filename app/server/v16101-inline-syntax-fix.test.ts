@@ -14,8 +14,8 @@ describe("1.6.101 raw-template fix", () => {
     expect(html).not.toMatch(/async\s*\n\s*async function saveTrainingEntry/);
   });
   it("ships as 1.6.101 / 134", () => {
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain('versionName "1.6.111"');
-    expect(gradle).toContain("versionCode 144");
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain('versionName "1.0"');
+    expect(gradle).toContain("versionCode 145");
   });
 });

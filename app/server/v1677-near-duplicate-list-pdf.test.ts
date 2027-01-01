@@ -96,8 +96,8 @@ describe("1.6.84 near duplicates + student list fills the page", () => {
     for (const phrase of ["تكرار قريب:", "تكرار قريب: اسم داخل اسم أطول", "دمج هذا الزوج"]) {
       expect(i18n).toContain(phrase);
     }
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain('versionName "1.6.111"');
-    expect(gradle).toContain("versionCode 144");
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain('versionName "1.0"');
+    expect(gradle).toContain("versionCode 145");
   });
 });

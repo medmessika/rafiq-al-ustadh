@@ -100,7 +100,7 @@ describe("1.6.56 round two: backup reminder, Drive, fingerprint, missing marks, 
       "unlockWithBiometric", "toggleBiometricUnlock",
       "missingMarksList", "openMissingStudent", "termComparison",
       "مقارنة نتائج الفصول", "علامات ناقصة", "فتح بالبصمة",
-      "إصدار التطبيق 1.6.111",
+      "إصدار التطبيق 1.0",
     ]) expect(html).toContain(marker);
     // PIN remains the permanent fallback; disabling fingerprint keeps it.
     expect(html).toContain("البصمة تفتح التطبيق بسرعة، والرقم السري يبقى احتياطًا دائمًا");
@@ -110,8 +110,8 @@ describe("1.6.56 round two: backup reminder, Drive, fingerprint, missing marks, 
     expect(driveAuthExists).toBe(false); // 1.6.101: Drive remnants removed, backup stays manual
     expect(manifest).toContain("android.permission.USE_BIOMETRIC");
     expect(gradle).not.toContain("play-services-auth");
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
     expect(buildScript).toContain("round-two-core.js");
     for (const phrase of ["علامات ناقصة", "مقارنة نتائج الفصول", "فتح بالبصمة", "تذكير بالنسخ الاحتياطي"]) {
       expect(i18n).toContain(phrase);

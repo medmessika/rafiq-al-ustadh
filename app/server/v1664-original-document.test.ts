@@ -44,8 +44,8 @@ describe("1.6.65 original document display", () => {
     expect(html).toContain("لا يوجد على هاتفك تطبيق يفتح ملفات Word");
     expect(i18n).toContain('"فتح الوثيقة الأصلية", "Open original document"');
     expect(i18n).toContain('"النص المستخرج (قراءة سريعة)", "Extracted text (quick read)"');
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
   });
 });

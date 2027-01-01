@@ -74,6 +74,6 @@ describe("1.6.51 practical/oral component automatic zero", () => {
     expect(html).toContain("await addRow('students',withPracticalZero(clone(item.row)))");
     // Clearing the practical box while enabled returns to the automatic 0.
     expect(html).toContain("component==='practical'&&normalized.value===null&&profile?.hasPractical");
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(html).toContain("إصدار التطبيق 1.0");
   });
 });

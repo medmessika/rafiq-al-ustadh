@@ -41,8 +41,8 @@ describe("1.6.84 student list PDF uses gradebook rules, text centred in cell", (
 
   it("bulk duplicate decision untouched, version bumped", () => {
     expect(html).toContain("applyImportDuplicateDecision('update')");
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain('versionName "1.6.111"');
-    expect(gradle).toContain("versionCode 144");
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain('versionName "1.0"');
+    expect(gradle).toContain("versionCode 145");
   });
 });

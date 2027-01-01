@@ -129,9 +129,9 @@ describe("1.6.84 الجولة هـ: السحب العشوائي", () => {
   it("ربط الوحدة والإصدار والترجمات، بلا إسناد حالة داخل computed", () => {
     expect(html).toContain('<script src="/random-draw-core.js"></script>');
     expect(buildWeb).toContain('"random-draw-core.js"');
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
     for (const phrase of ["سجّل مشاركة", "الأقل مشاركة أولًا", "فرق مخبر متوازنة", "مؤقّت إجابة (دقائق)"]) {
       expect(i18n).toContain(phrase);
     }

@@ -71,8 +71,8 @@ describe("1.6.61 feedback: missing-marks list only (user was on 1.6.58)", () => 
   });
 
   it("bumps version to 1.6.65 / 96", () => {
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
   });
 });

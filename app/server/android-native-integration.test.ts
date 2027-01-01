@@ -106,9 +106,9 @@ describe("تكامل Android الأصلي", () => {
 
   it("يرفع رقم نسخة Android ويعرض علامة الإصدار الحالية في الإعدادات", () => {
     expect(capacitorConfig).toContain('appName: "رفيق الأستاذ"');
-    expect(androidBuild).toContain("versionCode 144");
-    expect(androidBuild).toContain('versionName "1.6.111"');
-    expect(indexHtml).toContain("إصدار التطبيق 1.6.111");
+    expect(androidBuild).toContain("versionCode 145");
+    expect(androidBuild).toContain('versionName "1.0"');
+    expect(indexHtml).toContain("إصدار التطبيق 1.0");
     expect(indexHtml).not.toContain("الأيقونة والمواد المنقحة");
   });
 

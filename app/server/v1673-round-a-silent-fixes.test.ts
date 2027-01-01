@@ -119,9 +119,9 @@ describe("1.6.84 round A silent fixes", () => {
   });
 
   it("version, wiring and translations", () => {
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
+    expect(html).toContain("إصدار التطبيق 1.0");
     expect(html).toContain("silent-fixes-core.js");
     expect(buildScript).toContain("silent-fixes-core.js");
     for (const phrase of ["فحص البيانات: مكررون ويتامى ونواقص", "شارك الجميع، بدأت جولة جديدة.", "الفوج 1", "تم حذف الحصة وإلغاء تنبيهاتها."]) {

@@ -76,8 +76,8 @@ describe("1.6.84 extra documents page fill + 09:00 column", () => {
   });
 
   it("bumps version to 1.6.84 / 105", () => {
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
+    expect(html).toContain("إصدار التطبيق 1.0");
   });
 });

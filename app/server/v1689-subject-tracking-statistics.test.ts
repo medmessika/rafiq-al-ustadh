@@ -203,9 +203,9 @@ describe("all-subjects round C: tracking, statistics, رقمنة (1.6.101)", () 
   });
 
   it("wires UI, translations and version 1.6.101", () => {
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
     expect(html).toContain("importSubjectGroups,gradeImportUpdateGroups,resolveImportSubject");
     for (const phrase of ["مادة الملف", "تخطي هذه المادة", "اختر قرارك", "التعبير الشفوي"]) {
       expect(i18n).toContain(phrase);

@@ -228,9 +228,9 @@ describe("all-subjects round D: prints, timetable, library (1.6.101)", () => {
   });
 
   it("wires UI, translations x5 and version 1.6.101", () => {
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
     for (const phrase of ["Show all subjects", "Afficher toutes les matières",
       "Mostrar todas las asignaturas", "Alle Fächer anzeigen", "Mostra tutte le materie",
       "Another subject (free text)", "My default subject"]) {

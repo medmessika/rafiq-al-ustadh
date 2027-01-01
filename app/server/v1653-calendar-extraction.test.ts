@@ -114,6 +114,6 @@ describe("1.6.53 calendar extraction on the phone", () => {
     expect(html).toContain("calendarErrorMessage");
     expect(html).toContain("رفع صورة رزنامة العطل والاختبارات");
     expect(html).toContain("رزنامة العطل المدرسية والاختبارات الفصلية - ");
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(html).toContain("إصدار التطبيق 1.0");
   });
 });

@@ -57,7 +57,7 @@ describe("primary stage (1.6.101)",()=>{
     expect(imp.totalCount).toBe(1);
   });
   it("UI: descriptive context منشور 522, mastery print, /10 gradebook, version",()=>{
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(html).toContain("إصدار التطبيق 1.0");
     expect(html).toContain("كشف مستويات التحكم");
     expect(html).toContain("exportMasteryPdf");
     expect(html).toContain("level===3&&subject==='اللغة الإنجليزية'");

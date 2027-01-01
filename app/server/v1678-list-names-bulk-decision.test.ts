@@ -46,8 +46,8 @@ describe("1.6.84 list names not clipped + bulk duplicate decision", () => {
     for (const phrase of ["تحديث الموجود في كل الحالات المتشابهة", "إضافة جديد في كلها", "حالات متشابهة تحتاج قرارك:"]) {
       expect(i18n).toContain(phrase);
     }
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain('versionName "1.6.111"');
-    expect(gradle).toContain("versionCode 144");
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain('versionName "1.0"');
+    expect(gradle).toContain("versionCode 145");
   });
 });

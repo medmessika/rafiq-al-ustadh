@@ -103,9 +103,9 @@ describe("round B students", () => {
     expect(html).toContain("حقول اختيارية: الولي والهاتف والصورة");
     expect(html).toContain("الصورة تُحفظ داخل التطبيق فقط ولا تُرسل لأي خادم.");
     expect(html).toContain('src="/students-core.js"');
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
     for (const phrase of ["ابحث في جميع التلاميذ...", "نقل المحددين", "هاتف الولي", "نموذج الاستيراد"]) {
       expect(i18n).toContain(phrase);
     }

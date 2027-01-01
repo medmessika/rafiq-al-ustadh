@@ -118,6 +118,6 @@ describe("1.6.55 calendar holidays and stage respect", () => {
     expect(html).toContain("onboardingForm.stage=normalizeStage(onboardingForm.stage)||'middle'");
     expect(html).toContain("filterLibrary(records.lessonPlans");
     expect(readFileSync(resolve(process.cwd(), "client/lesson-plan-core.js"), "utf8")).toContain("stageKey(item.stage) !== stageKey(filters.stage)");
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(html).toContain("إصدار التطبيق 1.0");
   });
 });

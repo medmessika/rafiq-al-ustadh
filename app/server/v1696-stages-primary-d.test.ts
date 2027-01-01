@@ -163,9 +163,9 @@ describe("primary timetable/prints round D (1.6.101)", () => {
 
   it("notifications respect primary weekend; version 1.6.101/130", () => {
     expect(html).toContain("currentStage()==='primary'&&(at.getDay()===5||at.getDay()===6)");
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain('versionName "1.6.111"');
-    expect(gradle).toContain("versionCode 144");
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain('versionName "1.0"');
+    expect(gradle).toContain("versionCode 145");
     // library/progression active-subject filter already in place
     expect(html).toContain("progressionShowAllSubjects");
     expect(html).toContain("lessonLibraryShowAllSubjects");

@@ -55,7 +55,7 @@ describe("1.6.50 template structure regression", () => {
       "view==='dashboard'",
       "view==='students'",
       "view==='settings'",
-      "إصدار التطبيق 1.6.111",
+      "إصدار التطبيق 1.0",
     ]) {
       expect(html, marker).toContain(marker);
     }

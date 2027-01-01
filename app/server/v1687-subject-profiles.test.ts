@@ -107,6 +107,6 @@ describe("all-subjects round A: profiles and safe migration (1.6.101)", () => {
     expect(i18n).toContain("Asignatura activa");
     expect(i18n).toContain("Aktives Fach");
     expect(i18n).toContain("Materia attiva");
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(html).toContain("إصدار التطبيق 1.0");
   });
 });

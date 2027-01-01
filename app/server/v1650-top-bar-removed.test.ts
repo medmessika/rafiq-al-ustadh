@@ -41,7 +41,7 @@ describe("1.6.50 duplicate top bar removal", () => {
       'data-settings-section="calculation"',
       'data-settings-section="advanced"',
       "الوضع الليلي",
-      "إصدار التطبيق 1.6.111",
+      "إصدار التطبيق 1.0",
     ]) {
       expect(html, marker).toContain(marker);
     }

@@ -150,9 +150,9 @@ describe("1.6.70 round two: text notebook, progression, daily notebook", () => {
     expect(html).toContain("dailyNotebookRows");
     expect(html).toContain("textbookRowHtml(l,formatDate,{stage:currentStage()");
     expect(html).toContain("dailyPageHtml(pageRows");
-    expect(html).toContain("إصدار التطبيق 1.6.111");
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
+    expect(html).toContain("إصدار التطبيق 1.0");
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
     for (const phrase of ["تسجيل حصة", "الدرس التالي المقترح:", "سير الحصة", "نسخ الدرس"]) {
       expect(i18n).toContain(phrase);
     }

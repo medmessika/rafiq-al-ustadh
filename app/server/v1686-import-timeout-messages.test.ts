@@ -35,6 +35,6 @@ describe("import analysis timeout and distinct errors (1.6.101)", () => {
   });
 
   it("bumps the app version", () => {
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(html).toContain("إصدار التطبيق 1.0");
   });
 });

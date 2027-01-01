@@ -21,8 +21,8 @@ describe("1.6.84 navigation freeze regression", () => {
   });
 
   it("version bumped to 1.6.84 / 107", () => {
-    expect(gradle).toContain("versionCode 144");
-    expect(gradle).toContain('versionName "1.6.111"');
-    expect(html).toContain("إصدار التطبيق 1.6.111");
+    expect(gradle).toContain("versionCode 145");
+    expect(gradle).toContain('versionName "1.0"');
+    expect(html).toContain("إصدار التطبيق 1.0");
   });
 });
